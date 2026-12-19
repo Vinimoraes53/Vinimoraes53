@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou o Vinicios Moraes 👋
 
-<!--
-**Vinimoraes53/Vinimoraes53** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Ciência de Dados na UFRRJ (Três Rios/RJ)**, técnico em computação pela FAETEC e estagiário de Ciência de Dados na UFRRJ, trabalhando com bancos de dados, relatórios e automação.
 
-Here are some ideas to get you started:
+Minha base mistura **engenharia, matemática e tecnologia**: já atuei em estágio de engenharia na Prefeitura de Três Rios e com ensino de informática e matemática.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que eu estudo e uso
+- Análise de dados e banco de dados (SQL/MySQL)
+- Python e Jupyter Notebook
+- Power BI e Excel
+- HTML, CSS, JavaScript, PHP, Java e TypeScript
+
+## Projetos em destaque
+- **trabalho-banco-de-dados-ecommerce** — projeto de Banco de Dados da UFRRJ
+- **tcc** — TCC do técnico em computação (FAETEC)
+- **mobile** — projeto mobile em TypeScript
+
+Aberto a oportunidades **CLT ou PJ** em dados e tecnologia, remoto ou híbrido.
+
+📍 Três Rios/RJ · [LinkedIn](https://www.linkedin.com/in/vinicios-moraes/)
