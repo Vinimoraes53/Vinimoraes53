@@ -16,9 +16,8 @@ Banco de dados em SQL/PostgreSQL, limpeza e análise com Python, relatório, gr�
 - Algoritmos e estruturas de dados em C
 
 ## Aprendendo agora 🚀
-- Inteligência artificial e aprendizado de máquina aplicados a vendas
-- AWS: S3, RDS e arquitetura de nuvem para dados
-- Dashboard em Power BI e previsão de demanda
+- Dashboard em Power BI e previsão de vendas com estatística
+- Nuvem para dados: armazenamento e banco de dados gerenciado
 
 ## Outros projetos
 - **trabalho-banco-de-dados-ecommerce** — projeto de Banco de Dados da UFRRJ
